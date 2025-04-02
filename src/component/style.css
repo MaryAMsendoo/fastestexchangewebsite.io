@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    overflow-x: hidden;
+}
+
+:root {
+    --primary-color: #05295c;
+    --second-primary-color: #d81d83;
+}
+
+.inner_bg {
+    width: 100vw;
+    min-height: 82vh;
+    background-image: url("./assets/images/inner-bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.big-text span::after, .send_money::after, .client::after{
+    content: url("./assets/images/underline.png");
+    position: absolute;
+    bottom: -18%;
+    left: 60%;
+    transform: translate(-50%) scale(0.7);
+}
+
+.send_money::after{
+    bottom: -32%;
+}
+
+.client::after{
+    bottom: -60%;
+}
+
+/* trusted finantial */
+.trusted_financial {
+    width: 90vw;
+    height: fit-content;
+    background-image: url("./assets/images/trusted-bg.png");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: auto;
+}
+
+
