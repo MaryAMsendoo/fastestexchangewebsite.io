@@ -25,7 +25,7 @@ const Navbar = () => {
                     <div className="pl-12 flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6 w-full justify-between">
                         <ul className="flex md:flex-row flex-col md:pr-16 md:items-center md:gap-[4vw] gap-4">
                             <li>
-                                <NavLink to="/" className="">
+                                <NavLink to="/home" className="">
                                     Home
                                 </NavLink>
                             </li>

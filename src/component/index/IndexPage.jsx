@@ -9,7 +9,7 @@ import PublicCountry from './PublicCountry';
 import LetsBegin from './LetsBegin';
 import FooterSection from './FooterSection';
 
-export default function Home() {
+export default function IndexPage() {
     return (
         <>
             <Hero />

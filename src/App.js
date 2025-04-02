@@ -1,8 +1,11 @@
 import React from "react";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 import "./component/style.css";
-import Home from "./component/index";
+
 import Navbar from "./component/Navbar";
+import IndexPage from "./component/index/IndexPage";
+import Home from "./component/home/Home";
+
 
 export default function App() {
   return (
@@ -10,7 +13,8 @@ export default function App() {
       <div>
         <Navbar />
         <Routes>
-          <Route path="/" element={<Home />} />
+          <Route path="/" element={<IndexPage />} />
+          <Route path="/home" element={<Home/>} />
         </Routes>
       </div>
     </Router>

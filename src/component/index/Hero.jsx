@@ -6,7 +6,7 @@ import arrowRotate from "../assets/images/arrowup2.png";
 import chart from "../assets/images/chart.png";
 import success from "../assets/images/success.png";
 
-export default function Home() {
+export default function Hero() {
   return (
     <div className='inner_bg flex justify-center items-center'>
     <div className="max-w-100vw max-h-90vh">
@@ -19,9 +19,9 @@ export default function Home() {
 
                 <div className='pt-10 px-6'>
                     <div className='relative'>
-                        <img src={chart} alt="" className='absolute w-[180px] -top-[55px] right-[45px] z-[-20]' />
-                        <img src={success} alt="" className='absolute w-[140px] -top-6 md:top-[80px] -left-2 md:-left-[68px]' />
-                        <img src={indexImg} alt="" className='w-[82%]' />
+                        <img src={chart} alt="chart" className='absolute w-[180px] -top-[55px] right-[45px] z-[-20]' />
+                        <img src={success} alt="icon" className='absolute w-[140px] -top-6 md:top-[80px] -left-2 md:-left-[68px]' />
+                        <img src={indexImg} alt="man" className='w-[82%]' />
                     </div>
                 </div>
             </div>
