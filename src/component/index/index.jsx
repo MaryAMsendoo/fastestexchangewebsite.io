@@ -12,6 +12,7 @@ import WhatOurClientSay from './WhatOurClientSay';
 import TrustedFinancial from './TrustedFinancial';
 import PublicCountry from './PublicCountry';
 import LetsBegin from './LetsBegin';
+import FooterSection from './FooterSection';
 
 export default function Home() {
     return (
@@ -76,6 +77,7 @@ export default function Home() {
             <TrustedFinancial />
             <PublicCountry />
             <LetsBegin />
+            <FooterSection />
         </>
     )
 }

@@ -23,7 +23,7 @@ const Navbar = () => {
 
                 <div className={`nav-links duration-500 md:static absolute md:min-h-fit min-h-[60vh] left-0 ${menuOpen ? "top-[80%] min-h-[30vh] backdrop-blur-md white/30 gz-10 py-4" : "top-[-900%]"} md:w-auto w-full flex items-center px-5`}>
                     <div className="pl-12 flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6 w-full justify-between">
-                        <ul className="flex md:flex-row flex-col md:pr-10 md:items-center md:gap-[4vw] gap-4">
+                        <ul className="flex md:flex-row flex-col md:pr-16 md:items-center md:gap-[4vw] gap-4">
                             <li>
                                 <NavLink to="/" className="">
                                     Home
@@ -42,7 +42,7 @@ const Navbar = () => {
                             </li>
                         </ul>
 
-                        <ul className="flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-4">
+                        <ul className="flex md:flex-row flex-col md:items-center md:gap-[1vw] gap-4">
                             <li>
                                 <NavLink to="" >
                                     <div className="flex gap-1 pt">

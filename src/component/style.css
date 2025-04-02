@@ -4,7 +4,7 @@
     box-sizing: border-box;
 }
 
-body{
+body {
     overflow-x: hidden;
 }
 
@@ -23,7 +23,12 @@ body{
 }
 
 
-.big-text span::after, .send_money::after, .client::after, .popular_countries::after, .lets_begin::after{
+.big-text span::after,
+.send_money::after,
+.client::after,
+.popular_countries::after,
+.lets_begin::after,
+.box::after {
     content: url("./assets/images/underline.png");
     position: absolute;
     bottom: -18%;
@@ -31,19 +36,19 @@ body{
     transform: translate(-50%) scale(0.7);
 }
 
-.send_money::after{
+.send_money::after {
     bottom: -32%;
 }
 
-.client::after{
+.client::after {
     bottom: -60%;
 }
 
-.popular_countries::after{
-   bottom: -70%; 
+.popular_countries::after {
+    bottom: -70%;
 }
 
-.lets_begin::after{
+.lets_begin::after, .box::after {
     bottom: -65%;
 }
 
