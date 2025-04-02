@@ -13,15 +13,15 @@ const Navbar = () => {
     };
 
     return (
-        <header className="bg-white py-6 px-[8%]  overflow-x-hidden mb-8">
-            <nav className="flex justify-between bg-white shadow-md items-center py-6 px-[8%] w-full mx-0 px-4 md:px-4 z-60 fixed top-0 left-0">
+        <header className="bg-white py-6 overflow-x-hidden mb-8">
+            <nav className="flex justify-between bg-white shadow-md items-center py-6 md:px-[9%] px-[8%] w-full mx-0 px-4 md:px-4 z-[9999] fixed top-0 left-0">
                 <div className="cursor-pointer">
                     <NavLink>
                         <img src={logo} alt="logo" className="w-[100px]" />
                     </NavLink>
                 </div>
 
-                <div className={`nav-links duration-500 md:static absolute md:min-h-fit min-h-[60vh] left-0 ${menuOpen ? "top-[10%] min-h-[30vh] backdrop-blur-md white/30 gz-10" : "top-[-100%]"} md:w-auto w-full flex items-center px-5`}>
+                <div className={`nav-links duration-500 md:static absolute md:min-h-fit min-h-[60vh] left-0 ${menuOpen ? "top-[80%] min-h-[30vh] backdrop-blur-md white/30 gz-10 py-4" : "top-[-900%]"} md:w-auto w-full flex items-center px-5`}>
                     <div className="pl-12 flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6 w-full justify-between">
                         <ul className="flex md:flex-row flex-col md:pr-10 md:items-center md:gap-[4vw] gap-4">
                             <li>
