@@ -8,7 +8,7 @@ export default function FooterSection() {
         <footer className='px-[8%] pt-[8%] md:pt-[3%] pb-[3%] border border-t-1'>
             <div className='grid md:grid-cols-3 gap-4 text-[#70798D] text-[.7rem]'>
 
-                <div className="">
+                <div className="md:text-left text-center">
                     <div>
                         <img src={fastestlogo} alt="fasteslogo" className='w-[80px] pb-2' />
                     </div>
@@ -20,13 +20,10 @@ export default function FooterSection() {
                                 </NavLink>
                             </li>
                         </ul>
-                        <div className='w-[50%] mb-4 border-b-[1px] border-[var(--primary-color)] my-6'>
-                            <p className='flex justify-between text-[#70798D] text-[.7rem] leading-[2] pl-0'> <span className=''>Email</span><i class="flex justify-center items-center ml-6 h-[15px] w-[15px] rounded-full bg-[var(--primary-color)]"><img src={arrowup} alt="arrow" /></i></p>
-                        </div>
                     </div>
                 </div>
 
-                <div className="">
+                <div className="md:text-left text-center">
                     <ul className="flex md:flex-row flex-col md:pr-10 md:items-center md:gap-[2vw] gap-4">
                         <li>
                             <NavLink to="/" className="">
@@ -57,14 +54,13 @@ export default function FooterSection() {
                     </ul>
                 </div>
 
-
-                <div className=''>
-                    <div className='text-center mb-7 flex gap-4'>
-                        <i class="fab fa-facebook"></i>
-                        <i class="fab fa-twitter"></i>
-                        <i class="fab fa-instagram"></i>
-                        <i class="fab fa-linkedin"></i>
-                    </div>
+                <div className='md:text-left text-center'>
+                    <p className='text-center mb-7'>
+                        <i class="fab fa-facebook px-4"></i>
+                        <i class="fab fa-twitter px-4"></i>
+                        <i class="fab fa-instagram px-4"></i>
+                        <i class="fab fa-linkedin px-4"></i>
+                    </p>
                     <ul className='flex md:flex-row flex-col md:pr-10 md:items-center md:gap-[2vw] gap-4'>
                         <li>
                             <NavLink to="">
@@ -89,7 +85,7 @@ export default function FooterSection() {
                     </ul>
 
                     <div className='mt-7'>
-                        <p>&copy; Fastest | All Rights Reserved</p>
+                        <p>&copy; 2025 Fastest | All Rights Reserved</p>
                     </div>
                 </div>
             </div>

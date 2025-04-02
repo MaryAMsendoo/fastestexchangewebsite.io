@@ -13,7 +13,7 @@ export default function TrustedFinancial() {
                     </div>
 
 
-                    <div className="">
+                    <div className="hidden md:block">
                        <img src={people} alt="picture of people" className='w-[350px]' />
                     </div>
                 </div>
