@@ -13,65 +13,59 @@ const Navbar = () => {
     };
 
     return (
-        <header className="bg-white py-6 shadow-md overflow-x-hidden">
-            <nav className="flex justify-between items-center w-full mx-0 px-4 md:px-4">
+        <header className="bg-white py-6 px-[8%]  overflow-x-hidden mb-8">
+            <nav className="flex justify-between bg-white shadow-md items-center py-6 px-[8%] w-full mx-0 px-4 md:px-4 z-60 fixed top-0 left-0">
                 <div className="cursor-pointer">
                     <NavLink>
                         <img src={logo} alt="logo" className="w-[100px]" />
                     </NavLink>
                 </div>
 
-                <div className={`nav-links duration-500 md:static absolute md:min-h-fit min-h-[60vh] left-0 ${menuOpen ? "top-[10%] min-h-[30vh]" : "top-[-100%]"} md:w-auto w-full flex items-center px-5`}>
+                <div className={`nav-links duration-500 md:static absolute md:min-h-fit min-h-[60vh] left-0 ${menuOpen ? "top-[10%] min-h-[30vh] backdrop-blur-md white/30 gz-10" : "top-[-100%]"} md:w-auto w-full flex items-center px-5`}>
+                    <div className="pl-12 flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6 w-full justify-between">
+                        <ul className="flex md:flex-row flex-col md:pr-10 md:items-center md:gap-[4vw] gap-4">
+                            <li>
+                                <NavLink to="/" className="">
+                                    Home
+                                </NavLink>
+                            </li>
 
-                    <ul className="flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6">
-                        <li>
-                            <NavLink to="/" className="">
-                                Home
-                            </NavLink>
-                        </li>
+                            <li>
+                                <NavLink to="">
+                                    About
+                                </NavLink>
+                            </li>
+                            <li>
+                                <NavLink to="">
+                                    Contact
+                                </NavLink>
+                            </li>
+                        </ul>
 
-                        <li>
-                            <NavLink to="">
-                                About
-                            </NavLink>
-                        </li>
-                        <li>
-                            <NavLink to="">
-                                Contact
-                            </NavLink>
-                        </li>
-                    </ul>
+                        <ul className="flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-4">
+                            <li>
+                                <NavLink to="" >
+                                    <div className="flex gap-1 pt">
+                                        <img src={uk} alt="en" className="pt-1 w-[20px] h-[20px]" />
+                                        <span className="text-sm text-[.8ren] font-[500]">EN</span>
+                                    </div>
+                                </NavLink>
+                            </li>
+
+                            <li>
+                                <NavLink to="">
+                                    Login
+                                </NavLink>
+                            </li>
+
+                            <li>
+                                <NavLink to="" style={{ backgroundColor: "var(--primary-color)" }} className="text-white px-4 py-2 rounded-md">
+                                    Register
+                                </NavLink>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
-
-                <div
-                    className={`nav-links duration-500 md:static absolute md:min-h-fit min-h-[60vh] left-0 ${menuOpen ? "top-[20%]" : "top-[-100%]"
-                        } md:w-auto w-40 flex items-center px-4`}
-                >
-                    <ul className="flex md:flex-row flex-col md:items-center md:gap-[2vw] gap-8">
-                        <li>
-                            <NavLink to="" >
-                                <div className="flex gap-1 pt">
-                                    <img src={uk} alt="en" className="pt-1 w-[20px] h-[20px]"/>
-                                    <span className="text-sm text-[.8ren] font-[500]">EN</span>
-                                </div>
-                            </NavLink>
-                        </li>
-
-                        <li>
-                            <NavLink to="">
-                                Login
-                            </NavLink>
-                        </li>
-
-                        <li>
-                            <NavLink to="" style={{ backgroundColor: "var(--primary-color)" }} className="text-white px-4 py-2 rounded-md">
-                                Register
-                            </NavLink>
-                        </li>
-
-                    </ul>
-                </div>
-
 
                 <div className="flex items-center gap-6 md:hidden">
                     <IonIcon

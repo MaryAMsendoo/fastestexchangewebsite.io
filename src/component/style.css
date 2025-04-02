@@ -23,7 +23,7 @@ body{
 }
 
 
-.big-text span::after, .send_money::after, .client::after{
+.big-text span::after, .send_money::after, .client::after, .popular_countries::after, .lets_begin::after{
     content: url("./assets/images/underline.png");
     position: absolute;
     bottom: -18%;
@@ -39,6 +39,14 @@ body{
     bottom: -60%;
 }
 
+.popular_countries::after{
+   bottom: -70%; 
+}
+
+.lets_begin::after{
+    bottom: -65%;
+}
+
 /* trusted finantial */
 .trusted_financial {
     width: 90vw;
@@ -50,4 +58,4 @@ body{
     margin: auto;
 }
 
-
+/* let's begin */

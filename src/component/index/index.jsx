@@ -10,11 +10,13 @@ import SendMoneyInstantly from './SendMoneyInstantly';
 import WhyFastest from './WhyFastest';
 import WhatOurClientSay from './WhatOurClientSay';
 import TrustedFinancial from './TrustedFinancial';
+import PublicCountry from './PublicCountry';
+import LetsBegin from './LetsBegin';
 
 export default function Home() {
     return (
         <>
-            <div className='inner_bg'>
+            <div className='inner_bg flex justify-center items-center'>
                 <div className="max-w-100vw max-h-90vh">
                     <div className=''>
                         <div className="container grid lg:grid-cols-2 sm:grid-cols-1 gap-8 pt-[4%] px-[5%] pb-[0%]">
@@ -26,15 +28,14 @@ export default function Home() {
                             <div className='pt-10 px-6'>
                                 <div className='relative'>
                                     <img src={chart} alt="" className='absolute w-[180px] -top-[55px] right-[45px] z-[-20]' />
-                                    <img src={success} alt="" className='absolute w-[140px] top-[80px] -left-[68px]' />
+                                    <img src={success} alt="" className='absolute w-[140px] -top-6 md:top-[80px] -left-2 md:-left-[68px]' />
                                     <img src={indexImg} alt="" className='w-[82%]' />
                                 </div>
                             </div>
                         </div>
                     </div>
 
-
-                    <div className="card_container w-full grid lg:grid-cols-3 md:grid-cols-2 sm:grid-cols-1">
+                    <div className="card_container w-full grid lg:grid-cols-3 md:grid-cols-2 px-[8%] sm:grid-cols-1">
 
                         <div className="bg-[#f8e9f0] font-bold px-[20px] py-0 flex justify-between">
                             <div>
@@ -73,6 +74,8 @@ export default function Home() {
             <WhyFastest />
             <WhatOurClientSay />
             <TrustedFinancial />
+            <PublicCountry />
+            <LetsBegin />
         </>
     )
 }

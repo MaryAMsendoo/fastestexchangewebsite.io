@@ -7,10 +7,10 @@ import arrowup from "../assets/images/p_arrow-rt.png";
 
 export default function SendMoneyInstantly() {
     return (
-        <section className='px-[10%] py-[6%]'>
+        <section className='px-[10%] py-[8%]'>
             <div className='grid lg:grid-cols-12 gap-16'>
 
-                <div className='bg-[#F0F4F9] lg:col-span-5 p-6 text-[#555D68]'>
+                <div className='bg-[#F0F4F9] lg:col-span-5 p-4 text-[#555D68]'>
                     <div>
                         <p className='text-[0.7rem] text-[#555D68] py-2'>You send exactly</p>
                     </div>

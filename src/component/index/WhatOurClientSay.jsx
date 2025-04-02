@@ -5,10 +5,10 @@ import profile from "../assets/images/profile.png";
 export default function WhatOurClientSay() {
     return (
         <>
-            <div className='px-[10%] py-[6%] grid lg:grid-cols-12 gap-8'>
+            <div className='px-[8%] py-[6%] grid lg:grid-cols-12 gap-8'>
 
                 <div className='lg:col-span-5 px-12'>
-                    <p className='flex color-[#002455] tracking-[0.3rem] uppercase text-[.7rem]'>WHY FASTEST?<span className='text-[var(--second-primary-color)] text-2xl leading-[.5] pl-3'>&#8594;</span></p>
+                    <p className='flex color-[#002455] tracking-[0.3rem] uppercase text-[.7rem]'>Testimonials<span className='text-[var(--second-primary-color)] text-2xl leading-[.5] pl-3'>&#8594;</span></p>
                     <h3 className='pt-6 text-[1.5rem] font-[800] leading-[1.3]'>What our <br /><span className='relative text-[var(--second-primary-color)] client'>Clients</span> say</h3>
                     <p className='text-[.7rem] text-[#555D68] py-12'>Here's what some of our clients have to say about their experience using Fastest</p>
                 </div>
