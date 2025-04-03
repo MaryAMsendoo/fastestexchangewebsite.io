@@ -17,6 +17,7 @@ export default function FAQ() {
                     <p className='flex justify-between gap-4 leading-[2] pl-2 text-[#555D68] text-[.5rem] py-4'> <span className=''>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. 
                         Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</span><i class=""><img src={arrowup} alt="indicator" className='md:w-[10px] w-[22px] pt-2' /></i></p>
                 </div>
+                {/* questions */}
                 <div className='m-[auto] my-6 border-b-[1px] border-[#E4E4E4] pb-2'>
                     <p className='flex justify-between text-center leading-[2] pl-2'> <span className=''>How can i open an account?</span><i class=""><img src={arrowup} alt="indicator" className='w-[10px] pt-2' /></i></p>
                 </div>

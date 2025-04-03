@@ -5,6 +5,7 @@ import "./component/style.css";
 import Navbar from "./component/Navbar";
 import IndexPage from "./component/index/IndexPage";
 import About from "./component/about/About";
+import Contact from "./component/contact/Contact";
 
 
 export default function App() {
@@ -16,6 +17,7 @@ export default function App() {
           <Route path="/" element={<IndexPage />} />
           <Route path="/home" element={<IndexPage/>} />
           <Route  path="/about" element={<About />}/>
+          <Route path="/contact" element={<Contact />} />
         </Routes>
       </div>
     </Router>
