@@ -1,6 +1,5 @@
 import React from 'react';
 import fastestlogo from "../assets/images/logo.png";
-import arrowup from "../assets/images/p_arrow-rt.png";
 import { NavLink } from 'react-router-dom';
 
 export default function FooterSection() {
