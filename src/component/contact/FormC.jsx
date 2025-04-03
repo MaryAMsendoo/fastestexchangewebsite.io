@@ -17,25 +17,25 @@ export default function FormC() {
                         <input
                             type="text"
                             id="name"
-                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500 py-2"
+                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500 bg-transparent py-2"
                             placeholder="Enter your name"
                         />
                         <input
                             type="text"
                             id="name"
-                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500 py-2"
+                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500  bg-transparent py-2"
                             placeholder="Email Address"
                         />
                         <input
                             type="text"
                             id="name"
-                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500 py-2"
+                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500  bg-transparent py-2"
                             placeholder="Phone Number"
                         />
                         <input
                             type="text"
                             id="name"
-                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500 py-2"
+                            class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500  bg-transparent py-2"
                             placeholder="Let us know how we can help"
                         />
 
