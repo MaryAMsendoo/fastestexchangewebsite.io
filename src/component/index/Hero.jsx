@@ -5,6 +5,7 @@ import arrowUp from "../assets/images/arrowup.png";
 import arrowRotate from "../assets/images/arrowup2.png";
 import chart from "../assets/images/chart.png";
 import success from "../assets/images/success.png";
+import bglogo from "../assets/images/fastest-logo.png";
 
 export default function Hero() {
     return (
@@ -19,6 +20,9 @@ export default function Hero() {
 
                         <div className='pt-10 px-6'>
                             <div className='relative'>
+                                <div className='absolute -top-[25%] right-[15%] -z-20'>
+                                    <img src={bglogo} alt="logo" className='w-[45%]' />
+                                </div>
                                 <img src={chart} alt="chart" className='absolute w-[180px] -top-[55px] right-[45px] z-[-20]' />
                                 <img src={success} alt="icon" className='absolute w-[140px] -top-6 md:top-[80px] -left-2 md:-left-[68px]' />
                                 <img src={indexImg} alt="man" className='w-[82%]' />
@@ -27,33 +31,35 @@ export default function Hero() {
                     </div>
                 </div>
 
-                <div className="card_container w-full grid lg:grid-cols-3 md:grid-cols-2 px-[8%] sm:grid-cols-1">
+                <div className="font-bold w-full grid lg:grid-cols-3 md:grid-cols-2 px-[8%] sm:grid-cols-1">
 
-                    <div className="bg-[#f8e9f0] font-bold px-[20px] py-0 flex justify-between">
-                        <div>
-                            <img src={arrowDown} alt="" className='w-[70%]' />
+                    <div className="bg-[#f8e9f0] flex items-center px-2">
+                        <div className='w-1/2'>
+                            <img src={arrowDown} alt="" className='w-[100px]' />
                         </div>
-                        <div className='pt-10 px-6' style={{ color: "var(--second-primary-color)" }}>
+                        <div className='pt-4' style={{ color: "var(--second-primary-color)" }}>
                             <p>More Currencies</p>
                             <p>More Controls</p>
                         </div>
                     </div>
 
-                    <div className="bg-[#d9dff5] text-[#2f45ab] font-bold px-[20px] py-0 flex justify-between">
-                        <div>
-                            <img src={arrowRotate} alt="" className='w-[70%]' />
+                    <div className="bg-[#d9dff5] text-[#2f45ab] flex items-center px-2">
+
+                        <div className='w-1/2'>
+                            <img src={arrowRotate} alt="" className='w-[100px]' />
                         </div>
-                        <div className='pt-10 px-6 text-[#1e3ca1]'>
+                        <div className='pt-4 text-[#1e3ca1]'>
                             <p>Secure</p>
                             <p>Hassle-free</p>
                         </div>
+
                     </div>
 
-                    <div className="bg-[#dfebfb] text-[#0b2142] font-bold px-[20px] py-0 flex justify-between">
-                        <div className='pt-6 pl-4'>
-                            <img src={arrowUp} alt="" className='w-[70%]' />
+                    <div className="bg-[#dfebfb] text-[#0b2142] flex items-center px-2">
+                        <div className=' w-1/2'>
+                            <img src={arrowUp} alt="" className='w-[65px]' />
                         </div>
-                        <div className='pt-10 px-6' style={{ color: "var(--primary-color)" }}>
+                        <div className='pt-4' style={{ color: "var(--primary-color)" }}>
                             <p>Fast</p>
                             <p>and Reliable</p>
                         </div>

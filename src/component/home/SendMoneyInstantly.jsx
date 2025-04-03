@@ -1,9 +1,7 @@
 import React from 'react';
 import arrow from "../assets/images/arrowupdown.png";
 import arrowup from "../assets/images/p_arrow-rt.png";
-import chart from "../assets/images/chart.png";
-import success from "../assets/images/success.png";
-import indexImg from "../assets/images/index-img.png"
+import indexImg from "../assets/images/Frame 2.png"
 
 export default function SendMoneyInstantly() {
     return (
@@ -14,9 +12,8 @@ export default function SendMoneyInstantly() {
                 <div className='lg:col-span-6 p-6'>
                     <div className='pt-10 px-6'>
                         <div className='relative'>
-                            <img src={chart} alt="chart" className='absolute w-[100px] md:w-[130px] -md:top-[0px] md:right-2 -top-[40px] right-[45px]' />
-                            <img src={success} alt="alert" className='absolute w-[100px] md:w-[140px] -top-0 md:top-[80px] -left-8 md:-left-[58px]' />
-                            <img src={indexImg} alt="man" className='w-[100%] pt-8' />
+                           
+                            <img src={indexImg} alt="image of a man" className='w-[100%] pt-8' />
                         </div>
                     </div>
                 </div>

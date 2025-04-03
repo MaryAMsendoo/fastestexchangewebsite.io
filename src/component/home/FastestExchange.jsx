@@ -28,6 +28,7 @@ export default function FastestExchange() {
                             <h1 className='px-6 pt-6 text-[2.5rem] md:text-[3.5rem] font-extrabold leading-none text-[var(--primary-color)] big-text'>Fastest <br /> Exchange <br />for <span className='relative text-[var(--second-primary-color)] '>You.</span></h1>
                             <p className='pt-8 px-6 text-[#93969d] font-[400] text-[.8rem] md:text-[.9rem]'>Send Money Instantly, Buy and Sell USDT <br />& Bitcoin with Fastest</p>
 
+                                {/* countries */}
                             <div className=' px-6 pt-8 text-[#000000] text-[.6rem] font-[600]'>
                                 <p className='py-2 font-[800]'>Popular Countries We Send Money</p>
                                 <div className='flex gap-3'>

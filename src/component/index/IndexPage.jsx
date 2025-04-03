@@ -5,7 +5,7 @@ import SendMoneyInstantly from './SendMoneyInstantly';
 import WhyFastest from './WhyFastest';
 import WhatOurClientSay from './WhatOurClientSay';
 import TrustedFinancial from './TrustedFinancial';
-import PublicCountry from './PublicCountry';
+import PopularCountry from './PopularCountry';
 import LetsBegin from './LetsBegin';
 import FooterSection from './FooterSection';
 
@@ -18,7 +18,7 @@ export default function IndexPage() {
             <WhyFastest />
             <WhatOurClientSay />
             <TrustedFinancial />
-            <PublicCountry />
+            <PopularCountry />
             <LetsBegin />
             <FooterSection />
         </>
