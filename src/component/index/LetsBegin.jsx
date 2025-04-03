@@ -1,5 +1,5 @@
 import React from 'react';
-import bg from "../assets/images/fastest-logo.png";
+import bglogo from "../assets/images/fastest-logo.png";
 import laptop from "../assets/images/businessman-working-laptop 1.png";
 import arrowup from "../assets/images/p_arrow-rt.png";
 
@@ -12,7 +12,7 @@ export default function LetsBegin() {
                     <div className='bg-[#002455]'>
                         <div className="">
                             <div className='absolute left-[32%]'>
-                                <img src={bg} alt="lets image" className='w-[65%]' />
+                                <img src={bglogo} alt="logo" className='w-[65%]' />
                             </div>
                             <h3 className='px-8 py-12 text-white font-[800] leading-[1.3] text-[2rem]'>Let's <br /><span className='relative text-[var(--second-primary-color)] lets_begin'>Begin</span></h3>
                             <div className='text-[.7rem] text-[#FFFFFF] px-8  py-8'>

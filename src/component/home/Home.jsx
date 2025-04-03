@@ -1,13 +1,18 @@
 import React from 'react'
 import FastestExchange from './FastestExchange'
 import FooterSection from '../index/FooterSection'
+import HowItWorks from '../index/HowItWorks'
+import SendMoneyInstantly from './SendMoneyInstantly'
 
 export default function Home() {
     return (
         <div>
-            <div className='px-[8%] py-[3%]'>
+            <div className=''>
                 <FastestExchange />
+                <HowItWorks />
+                <SendMoneyInstantly />
             </div>
+
             <FooterSection />
         </div>
     )

@@ -61,8 +61,8 @@ export default function SendMoneyInstantly() {
                     <p className='text-[.7rem] py-3'>Delivery Time: By 54 seconds from now*</p>
 
                     <div className='px-6 flex justify-between text-[.7rem] mt-2'>
-                        <button className='px-6 py-2 border border-1 text-[var(--primary-color)] border-[var(--primary-color)] rounded-md hover:bg-gray-100 transition duration-200'>Compare Price</button>
-                        <button className='px-6 py-2 bg-[var(--primary-color)] text-[#2AD5FF] border border-1 border-[var(--primary-color)] rounded-md hover:bg-gray-100 transition duration-200'>Get Started</button>
+                        <button className='px-6 py-2 border border-1 text-[var(--primary-color)] border-[var(--primary-color)] rounded-md hover:bg-gray-200 transition duration-200'>Compare Price</button>
+                        <button className='px-6 py-2 bg-[var(--primary-color)] text-[#2AD5FF] rounded-md hover:bg-blue-900 transition duration-200'>Get Started</button>
                     </div>
                 </div>
 
@@ -75,10 +75,6 @@ export default function SendMoneyInstantly() {
                     <p className='flex text-[#555D68] text-[.7rem] font-bold leading-[2] px-4 py-6'> <span className='text-[#002455]'>View all</span><i class="flex justify-center items-center ml-6 h-[25px] w-[25px] rounded-full bg-[var(--primary-color)]"><img src={arrowup} alt="arrow" /></i></p>
                 </div>
             </div>
-
-
-
-
         </section>
 
     )

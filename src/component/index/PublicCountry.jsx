@@ -15,23 +15,29 @@ export default function PublicCountry() {
                 </div>
 
                 <div className='grid grid-cols-3 gap-4 uppercase'>
-                    <div className='flex px-2'><span><img className='w-[20px] pt-1' src={nigeria} alt="nigerian logo" /></span>
+                    <div className='flex px-2'>
+                        <img className='w-[20px] pt-1' src={nigeria} alt="nigerian logo" />
                         <span className='text-[.6rem] font-[600] pt-2 px-2 text-[#555D68]'>NGN</span>
                     </div>
-                    <div className='flex px-2'><span><img className='w-[20px] pt-1' src={uganda} alt="uganda logo" /></span>
+                    <div className='flex px-2'>
+                        <img className='w-[20px] pt-1' src={uganda} alt="uganda logo" />
                         <span className='text-[.6rem] font-[600] pt-2 px-2 text-[#555D68]'>uganda</span>
                     </div>
-                    <div className='flex px-2'><span><img className='w-[20px] pt-1' src={kenya} alt="kenya logo" /></span>
+                    <div className='flex px-2'>
+                        <img className='w-[20px] pt-1' src={kenya} alt="kenya logo" />
                         <span className='text-[.6rem] font-[600] pt-2 px-2 text-[#555D68]'>kenya</span>
                     </div>
                     
-                    <div className='flex px-2'><span><img className='w-[20px] pt-1' src={cameroon} alt="cameroon logo" /></span>
+                    <div className='flex px-2'>
+                        <img className='w-[20px] pt-1' src={cameroon} alt="cameroon logo" />
                         <span className='text-[.6rem] font-[600] pt-2 px-2 text-[#555D68]'>cameroon</span>
                     </div>
-                    <div className='flex px-2'><span><img className='w-[20px] pt-1' src={canada} alt="canada logo" /></span>
+                    <div className='flex px-2'>
+                        <img className='w-[20px] pt-1' src={canada} alt="canada logo" />
                         <span className='text-[.6rem] font-[600] pt-2 px-2 text-[#555D68]'>canada</span>
                     </div>
-                    <div className='flex px-2'><span><img className='w-[20px] pt-1' src={uae} alt="uae logo" /></span>
+                    <div className='flex px-2'>
+                        <img className='w-[20px] pt-1' src={uae} alt="uae logo" />
                         <span className='text-[.6rem] font-[600] pt-2 px-2 text-[#555D68]'>uae</span>
                     </div>
                 </div>
