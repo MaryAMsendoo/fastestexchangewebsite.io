@@ -35,7 +35,7 @@ export default function Hero() {
 
                     <div className="bg-[#f8e9f0] flex items-center px-2">
                         <div className='w-1/2'>
-                            <img src={arrowDown} alt="" className='w-[100px]' />
+                            <img src={arrowDown} alt="arrow" className='w-[100px]' />
                         </div>
                         <div className='pt-4' style={{ color: "var(--second-primary-color)" }}>
                             <p>More Currencies</p>
@@ -46,7 +46,7 @@ export default function Hero() {
                     <div className="bg-[#d9dff5] text-[#2f45ab] flex items-center px-2">
 
                         <div className='w-1/2'>
-                            <img src={arrowRotate} alt="" className='w-[100px]' />
+                            <img src={arrowRotate} alt="arrow" className='w-[100px]' />
                         </div>
                         <div className='pt-4 text-[#1e3ca1]'>
                             <p>Secure</p>
@@ -57,7 +57,7 @@ export default function Hero() {
 
                     <div className="bg-[#dfebfb] text-[#0b2142] flex items-center px-2">
                         <div className=' w-1/2'>
-                            <img src={arrowUp} alt="" className='w-[65px]' />
+                            <img src={arrowUp} alt="arrow" className='w-[65px]' />
                         </div>
                         <div className='pt-4' style={{ color: "var(--primary-color)" }}>
                             <p>Fast</p>

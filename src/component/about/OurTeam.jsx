@@ -77,8 +77,6 @@ export default function OurTeam() {
                         <p className='text-[#70798D]'>Technology</p>
                     </div>
 
-
-
                 </div>
             </div>
         </section>

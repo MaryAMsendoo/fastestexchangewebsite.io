@@ -9,7 +9,7 @@ export default function TrustedFinancial() {
                     <div className="px-14">
                         <h1 className='text-white text-[2rem] font-[800] leading-[1.3] py-6'>Trusted <span className='text-[#D71E7E]'>Financial Partner</span> for the Workforce</h1>
                         <p className='text-[.8rem] text-[white] pt-4'>Fastest Exchange is the universal way for you to manage money internationally. It's made for the world. And it's built to save your money and time, so you can do more of the things you love.</p>
-                        <button className='my-10 px-8 py-[8px] bg-gradient-to-r from-black to-[#06069a] opacity-70 text-[.6rem] text-[#2AD5FF] border border-1 border-[var(--primary-color)] rounded-md hover:bg-gray-100 transition duration-200'>Get Started</button>
+                        <button className='my-10 px-8 py-[8px] bg-gradient-to-r from-black to-[#06069a] opacity-70 text-[.6rem] text-[#2AD5FF] border border-1 border-[var(--primary-color)] rounded-md hover:bg-[#05295c] transition duration-200'>Get Started</button>
                     </div>
 
 
