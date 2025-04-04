@@ -32,7 +32,7 @@ export default function OurPromises() {
 
                 <div className='lg:col-span-6 pt-4 '>
                     <p className='flex color-[#002455] tracking-[0.3rem] uppercase text-[.6rem] md:text-[.7rem]'>About Us<span className='text-[var(--second-primary-color)] text-2xl leading-[.5] pl-3'>&#8594;</span></p>
-                    <div className='flex gap-6 text-[.7rem] text-[#555D68] py-12 '>
+                    <div className='flex gap-6 text-[.8rem] text-[#555D68] py-12 '>
                         <p>We serve both individuals and businesses seeking a better solution for sending and receiving funds globally.
                         </p>
                         <p className=''>Whether you need to pay international bills, receive payments from overseas clients, or send money to loved ones - Fastest meets your needs.</p>
