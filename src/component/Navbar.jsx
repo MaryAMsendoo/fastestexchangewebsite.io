@@ -12,11 +12,18 @@ const Navbar = () => {
         setMenuOpen(!menuOpen);
     };
 
+    const handleLinkClick = () => {
+        // Close the menu when a link is clicked on small screens
+        if (menuOpen) {
+            toggleMenu();
+        }
+    };
+
     return (
         <header className="bg-white py-6 overflow-x-hidden mb-8">
             <nav className="flex justify-between bg-white shadow-md items-center py-6 md:px-[9%] px-[8%] w-full mx-0 px-4 md:px-4 z-[9999] fixed top-0 left-0">
                 <div className="cursor-pointer hover:scale-[1.1] duration-300 ease-in-out">
-                    <NavLink>
+                    <NavLink to="/">
                         <img src={logo} alt="logo" className="w-[100px]" />
                     </NavLink>
                 </div>
@@ -25,21 +32,21 @@ const Navbar = () => {
                     <div className="pl-12 flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6 w-full justify-between">
                         <ul className="flex md:flex-row flex-col md:pr-16 md:items-center md:gap-[4vw] gap-4">
                             <li>
-                                <NavLink to="/home" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
+                                <NavLink to="/home" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     Home
                                     <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
-
                             </li>
 
                             <li>
-                                <NavLink to="/about" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
+                                <NavLink to="/about" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     About
                                     <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
                             </li>
+
                             <li>
-                                <NavLink to="/contact" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
+                                <NavLink to="/contact" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     Contact
                                     <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
@@ -48,24 +55,24 @@ const Navbar = () => {
 
                         <ul className="flex md:flex-row flex-col md:items-center md:gap-[1vw] gap-4">
                             <li>
-                                <NavLink to="" className="group relative inline-block py-2 px-3 focus:text-[#0d438d]">
+                                <NavLink to="" className="group relative inline-block py-2 px-3 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     <div className="flex gap-1 px-4">
                                         <img src={uk} alt="en" className="pt-1 pr-1 w-[20px] h-[19px]" />
-                                        <span className="text-sm text-[.8ren] font-[500]">EN</span>
+                                        <span className="text-sm text-[.8rem] font-[500]">EN</span>
                                         <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                     </div>
                                 </NavLink>
                             </li>
 
                             <li>
-                                <NavLink to="" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
+                                <NavLink to="" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     Login
                                     <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
                             </li>
 
                             <li>
-                                <NavLink to="" className="bg-[var(--primary-color)] py-2 px-5 text-white rounded-md hover:bg-[#264876]">
+                                <NavLink to="" className="bg-[var(--primary-color)] py-2 px-5 text-white rounded-md hover:bg-[#264876]" onClick={handleLinkClick}>
                                     Register
                                 </NavLink>
                             </li>

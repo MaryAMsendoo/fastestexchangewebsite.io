@@ -95,7 +95,7 @@ export default function Hero() {
                         </div>
                     </div>
 
-                    <div className="bg-[#dfebfb] text-[#0b2142] flex items-center px-2">
+                    <div className="bg-[#dfebfb] py-4 text-[#0b2142] flex items-center px-2">
                         <div className="w-1/2">
                             <img src={arrowUp} alt="arrow" className="w-[65px]" />
                         </div>
