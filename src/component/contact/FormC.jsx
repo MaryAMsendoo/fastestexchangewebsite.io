@@ -1,13 +1,32 @@
-import React from 'react';
-import map from "../assets/images/map.png";
+import React, { useState } from 'react';
 import arrowup from "../assets/images/p_arrow-rt.png";
 
 export default function FormC() {
+    const [formData, setFormData] = useState({
+        name: "",
+        email: "",
+        phone: "",
+        message: "",
+    })
+
+    const handleChange = (e) => {
+        const {id, value} = e.target;
+        setFormData((prev) => ({
+            ...prev,
+            [id]: value
+        }));
+    }
+
+    const handleSubmit = (e) => {
+        e.preventDefault();
+        console.log(formData);
+    }
+
     return (
 
         <div className='px-[8%] py-[3%] grid md:grid-cols-2 gap-y-5 gap-x-20'>
             <div className=''>
-                <form action="" className=''>
+                <form onSubmit={handleSubmit} action="" className=''>
                     <header>
                         <h3 className='text-[1.3rem] font-extrabold leading-none text-[var(--primary-color)]'>Fill In your <br /> <span className='text-[var(--second-primary-color)]'>Information</span></h3>
                         <p className='text-[.6rem] text-[#002455] pt-2'>and we'll be in touch as soon as we can!</p>
@@ -17,24 +36,30 @@ export default function FormC() {
                         <input
                             type="text"
                             id="name"
+                            value={formData.name}
+                            onChange={handleChange}
                             class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500 bg-transparent py-2"
                             placeholder="Enter your name"
                         />
                         <input
                             type="text"
-                            id="name"
+                            id="email"
+                            value={formData.email}
                             class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500  bg-transparent py-2"
                             placeholder="Email Address"
                         />
                         <input
                             type="text"
-                            id="name"
+                            id="phone"
+                            value={formData.phone}
                             class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500  bg-transparent py-2"
                             placeholder="Phone Number"
                         />
                         <input
                             type="text"
-                            id="name"
+                            id="message"
+                            value={formData.message}
+                            onChange={handleChange}
                             class="border-b-2 border-gray-200 w-full focus:outline-none focus:border-blue-500  bg-transparent py-2"
                             placeholder="Let us know how we can help"
                         />
