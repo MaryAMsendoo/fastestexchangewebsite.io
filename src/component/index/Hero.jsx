@@ -71,8 +71,8 @@ export default function Hero() {
                     className="font-bold w-full grid lg:grid-cols-3 md:grid-cols-2 px-[8%] sm:grid-cols-1"
                     initial={{ y: 100, opacity: 0 }}
                     transition={{ duration: 1, delay: 1.5 }}
-                    whileInView={{ opacity: 1, y: 0 }}
-                    viewport={{ once: false }}
+                    animate={{ opacity: 1, y: 0 }}
+                    
                 >
                     <div className="bg-[#f8e9f0] flex items-center px-2">
                         <div className="w-1/2">
