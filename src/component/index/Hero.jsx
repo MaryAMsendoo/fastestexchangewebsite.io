@@ -36,32 +36,33 @@ export default function Hero() {
                         </div>
 
                         <div className="pt-10 px-6 relative bg-[url('/image/fastest-logo.png')] bg-[contain] bg-left bg-no-repeat">
+                            <div>
+                                <motion.img
+                                    src={success}
+                                    alt="Successful transaction icon"
+                                    className="absolute w-[140px] top-10 md:top-[55px] left-2 md:-left-0"
+                                    initial={{ y: -100, opacity: 0 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: false }}
+                                    transition={{ duration: 1, delay: 1.3 }}
+                                />
 
-                            <motion.img
-                                src={success}
-                                alt="Successful transaction icon"
-                                className="absolute w-[140px] top-10 md:top-[55px] left-2 md:-left-0"
-                                initial={{ y: -100, opacity: 0 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: false }}
-                                transition={{ duration: 1, delay: 1.3 }}
-                            />
+                                <img
+                                    src={chart}
+                                    alt="chart"
+                                    className="absolute w-[180px] -top-[40px] right-[55px] z-[-20]"
+                                />
 
-                            <img
-                                src={chart}
-                                alt="chart"
-                                className="absolute w-[180px] -top-[40px] right-[55px] z-[-20]"
-                            />
-
-                            <motion.img
-                                src={indexImg}
-                                alt="Person standing with confidence"
-                                className="w-[82%] m-[auto] z-40"
-                                initial={{ y: -100, opacity: 0 }}
-                                whileInView={{ opacity: 1, y: 0 }}
-                                viewport={{ once: false }}
-                                transition={{ duration: 1, delay: 0.5 }}
-                            />
+                                <motion.img
+                                    src={indexImg}
+                                    alt="Person standing with confidence"
+                                    className="w-[82%] m-[auto] z-40"
+                                    initial={{ y: -100, opacity: 0 }}
+                                    whileInView={{ opacity: 1, y: 0 }}
+                                    viewport={{ once: false }}
+                                    transition={{ duration: 1, delay: 0.5 }}
+                                />
+                            </div>
                         </div>
                     </div>
                 </div>
@@ -72,7 +73,7 @@ export default function Hero() {
                     initial={{ y: 100, opacity: 0 }}
                     transition={{ duration: 1, delay: 1.5 }}
                     animate={{ opacity: 1, y: 0 }}
-                    
+
                 >
                     <div className="bg-[#f8e9f0] flex items-center px-2">
                         <div className="w-1/2">

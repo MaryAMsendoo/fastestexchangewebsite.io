@@ -3,48 +3,71 @@ import mapIcon from "../assets/images/typcn_location.png";
 import mailIcon from "../assets/images/fluent_mail-20-filled.png";
 import callIcon from "../assets/images/material-symbols_call-sharp.png";
 
-
+// You might want to use Framer Motion for spring animation. Here's how you'd import it:
+import { motion } from 'framer-motion';
 
 export default function WeAreMoreThanInternational() {
     return (
         <div className='relative flex justify-center items-center py-[6%] px-[8%]'>
             <div>
                 <div>
-                    <div>
-                        <h2 className='px-6 text-[1rem] text-center font-extrabold leading-none text-[var(--primary-color)]'>We're more than an International <br />
-                            <span className='relative text-[var(--second-primary-color)] '>Exchange Platform</span></h2>
-                    </div>
+                    {/* Heading with Animation */}
+                    <motion.div
+                        initial={{ opacity: 0, x: -50 }}
+                        whileInView={{ opacity: 1, x: 0 }}
+                        viewport={{ once: false }}
+                        transition={{ duration: 1, ease: "easeOut" }}
+                    >
+                        <h2 className='px-6 text-[1rem] text-center font-extrabold leading-none text-[var(--primary-color)]'>
+                            We're more than an International <br />
+                            <span className='relative text-[var(--second-primary-color)]'>Exchange Platform</span>
+                        </h2>
+                    </motion.div>
 
-                    {/* contact info */}
+                    {/* Contact info with Shake Animation */}
                     <div className="grid md:grid-cols-3 gap-10 pt-[10%] text-[#555D68] text-[.5rem] items-center">
 
-                        <div className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center">
+                        <motion.div
+                            className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center"
+                            animate={{ x: 0 }}
+                            initial={{ x: -10 }}
+                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: Infinity, repeatType: "reverse" }}
+                        >
                             <div className='flex px-2 gap-4'>
-                                <img className='w-[20px] h-[20px]' src={mapIcon} alt="nigerian logo" />
+                                <img className='w-[20px] h-[20px]' src={mapIcon} alt="location" />
                                 <p>No. 90 George Akume Way <br />Makurdi, Benue, Nigeria</p>
                             </div>
-                        </div>
+                        </motion.div>
 
-                        <div className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center">
+                        <motion.div
+                            className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center"
+                            animate={{ x: 0 }}
+                            initial={{ x: 10 }}
+                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: Infinity, repeatType: "reverse" }}
+                        >
                             <div className='flex px-2 gap-4'>
-                                <img className='w-[20px] h-[20px]' src={mailIcon} alt="nigerian logo" />
+                                <img className='w-[20px] h-[20px]' src={mailIcon} alt="email" />
                                 <p>hello@fastest.exchange <br />info@fastest.exchange</p>
                             </div>
-                        </div>
+                        </motion.div>
 
-                        <div className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center">
+                        <motion.div
+                            className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center"
+                            animate={{ x: 0 }}
+                            initial={{ x: -10 }}
+                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: Infinity, repeatType: "reverse" }}
+                        >
                             <div className='flex px-2 gap-4'>
-                                <img className='w-[20px] h-[20px]' src={callIcon} alt="nigerian logo" />
+                                <img className='w-[20px] h-[20px]' src={callIcon} alt="call" />
                                 <div>
                                     <p>+256 780 433 930</p>
                                     <p>+234 708 849 4910</p>
                                 </div>
                             </div>
-                        </div>
+                        </motion.div>
                     </div>
                 </div>
             </div>
-
         </div>
-    )
+    );
 }
