@@ -25,41 +25,47 @@ const Navbar = () => {
                     <div className="pl-12 flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6 w-full justify-between">
                         <ul className="flex md:flex-row flex-col md:pr-16 md:items-center md:gap-[4vw] gap-4">
                             <li>
-                                <NavLink to="/home" className="py-2 px-5 focus:bg-gray-100 focus:text-[#0d438d] rounded-md hover:text-[white] hover:bg-[#0d438d]">
+                                <NavLink to="/home" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
                                     Home
+                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
+
                             </li>
 
                             <li>
-                                <NavLink to="/about" className="py-2 px-5 focus:bg-gray-100 focus:text-[#0d438d] rounded-md hover:text-[white] hover:bg-[#0d438d]">
+                                <NavLink to="/about" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
                                     About
+                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
                             </li>
                             <li>
-                                <NavLink to="/contact" className="py-2 px-5 focus:bg-gray-100 focus:text-[#0d438d] rounded-md hover:text-[white] hover:bg-[#0d438d]">
+                                <NavLink to="/contact" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
                                     Contact
+                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
                             </li>
                         </ul>
 
                         <ul className="flex md:flex-row flex-col md:items-center md:gap-[1vw] gap-4">
                             <li>
-                                <NavLink to="">
+                                <NavLink to="" className="group relative inline-block py-2 px-3 focus:text-[#0d438d]">
                                     <div className="flex gap-1 px-4">
                                         <img src={uk} alt="en" className="pt-1 pr-1 w-[20px] h-[19px]" />
                                         <span className="text-sm text-[.8ren] font-[500]">EN</span>
+                                        <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                     </div>
                                 </NavLink>
                             </li>
 
                             <li>
-                                <NavLink to="" className="py-2 px-5 focus:bg-gray-100 focus:text-[#0d438d] rounded-md hover:text-[white] hover:bg-[#0d438d]">
+                                <NavLink to="" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]">
                                     Login
+                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
                                 </NavLink>
                             </li>
 
                             <li>
-                                <NavLink to="" className="bg-[var(--primary-color)] text-white px-4 py-2 rounded-md hover:bg-[#0e3f84]">
+                                <NavLink to="" className="bg-[var(--primary-color)] py-2 px-5 text-white rounded-md hover:bg-[#264876]">
                                     Register
                                 </NavLink>
                             </li>
