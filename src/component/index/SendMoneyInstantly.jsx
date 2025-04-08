@@ -130,7 +130,7 @@ export default function SendMoneyInstantly() {
                         variants={fadeUp}
                         className='text-[#002455] text-[2rem] font-[800] leading-[1] py-6 px-4'
                     >
-                        Send Money Instantly, <br /> Securely and Hassle-Free <br /> with <span className='relative text-[var(--second-primary-color)] send_money'>Fastest</span>
+                        Send Money Instantly, Securely and Hassle-Free <br /> with <span className='relative text-[var(--second-primary-color)] send_money'>Fastest</span>
                     </motion.h1>
 
                     <motion.p

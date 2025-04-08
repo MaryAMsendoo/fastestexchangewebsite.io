@@ -15,7 +15,7 @@ export default function Hero() {
                     <div className="container grid lg:grid-cols-2 sm:grid-cols-1 gap-8 pt-[4%] px-[5%] pb-[0%]">
                         <div className="py-4 px-8">
                             <motion.h1
-                                className="px-6 text-[3.5rem] font-extrabold leading-none text-[var(--primary-color)] big-text"
+                                className="px-6 md:text-[3.5rem] text-[2.8rem] font-extrabold leading-none text-[var(--primary-color)] big-text"
                                 initial={{ opacity: 0, y: -50 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 viewport={{ once: false }}
