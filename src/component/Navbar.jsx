@@ -32,23 +32,28 @@ const Navbar = () => {
                     <div className="pl-12 flex md:flex-row flex-col md:items-center md:gap-[4vw] gap-6 w-full justify-between">
                         <ul className="flex md:flex-row flex-col md:pr-16 md:items-center md:gap-[4vw] gap-4">
                             <li>
-                                <NavLink to="/home" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
+                                <NavLink
+                                    to="/home"
+                                    className="group relative inline-block py-2 px-5 focus:text-[#0d438d]"
+                                    onClick={handleLinkClick}
+                                >
                                     Home
-                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
+                                    <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] rounded-full transition-all duration-300 group-hover:w-full group-focus:w-full"></span>
                                 </NavLink>
                             </li>
+
 
                             <li>
                                 <NavLink to="/about" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     About
-                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
+                                    <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] rounded-full transition-all duration-300 group-hover:w-full group-focus:w-full"></span>
                                 </NavLink>
                             </li>
 
                             <li>
                                 <NavLink to="/contact" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     Contact
-                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
+                                    <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] rounded-full transition-all duration-300 group-hover:w-full group-focus:w-full"></span>
                                 </NavLink>
                             </li>
                         </ul>
@@ -59,7 +64,7 @@ const Navbar = () => {
                                     <div className="flex gap-1 px-4">
                                         <img src={uk} alt="en" className="pt-1 pr-1 w-[20px] h-[19px]" />
                                         <span className="text-sm text-[.8rem] font-[500]">EN</span>
-                                        <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
+                                        <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] rounded-full transition-all duration-300 group-hover:w-full group-focus:w-full"></span>
                                     </div>
                                 </NavLink>
                             </li>
@@ -67,7 +72,7 @@ const Navbar = () => {
                             <li>
                                 <NavLink to="" className="group relative inline-block py-2 px-5 focus:text-[#0d438d]" onClick={handleLinkClick}>
                                     Login
-                                    <span className="absolute bottom-0 left-0 h-[3px] rounded-full w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] transition-all duration-300 group-hover:w-full"></span>
+                                    <span className="absolute bottom-0 left-0 h-[3px] w-0 bg-gradient-to-r from-[#d81d83] to-[#2AD5FF] rounded-full transition-all duration-300 group-hover:w-full group-focus:w-full"></span>
                                 </NavLink>
                             </li>
 
