@@ -14,7 +14,7 @@ body {
 }
 
 .inner_bg {
-    width: 100%;
+    width: 100vw;
     min-height: 82vh;
     background-image: url("./assets/images/inner-bg.png");
     background-position: center;

@@ -10,7 +10,7 @@ import chart from "../assets/images/chart.png";
 export default function Hero() {
     return (
         <div className="inner_bg flex justify-center items-center">
-            <div className="">
+            <div className="w-full">
                 <div>
                     <div className="container grid lg:grid-cols-2 sm:grid-cols-1 gap-8 pt-[4%] px-[5%] pb-[0%]">
                         <div className="py-4 px-8">

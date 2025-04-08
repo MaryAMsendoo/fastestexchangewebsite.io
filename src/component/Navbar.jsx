@@ -21,7 +21,7 @@ const Navbar = () => {
 
     return (
         <header className="bg-white py-6 overflow-x-hidden mb-8">
-            <nav className="flex justify-between bg-white shadow-md items-center py-6 md:px-[9%] px-[8%] w-full mx-0 px-4 md:px-4 z-[9999] fixed top-0 left-0">
+            <nav className="flex justify-between bg-white shadow-md items-center py-6 md:px-[9%] px-[8%] w-full mx-0 px-[10%] z-[9999] fixed top-0 left-0">
                 <div className="cursor-pointer hover:scale-[1.1] duration-300 ease-in-out">
                     <NavLink to="/">
                         <img src={logo} alt="logo" className="w-[100px]" />

@@ -11,7 +11,7 @@ import FooterSection from './FooterSection';
 
 export default function IndexPage() {
     return (
-        <>
+        <div className='max-w-[100vw] object-cover overflow-hidden'>
             <Hero />
             <HowItWorks />
             <SendMoneyInstantly />
@@ -21,6 +21,6 @@ export default function IndexPage() {
             <PopularCountry />
             <LetsBegin />
             <FooterSection />
-        </>
+        </div>
     )
 }
