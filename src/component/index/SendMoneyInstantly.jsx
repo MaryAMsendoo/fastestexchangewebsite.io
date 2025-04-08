@@ -39,7 +39,7 @@ export default function SendMoneyInstantly() {
                     animate={{ x: 0, opacity: 1 }}
                     transition={{ duration: 0.8 }}
                     whileInView="show"
-                    viewport={{ once: false}}
+                    viewport={{ once: false }}
                     className='bg-[#F0F4F9] lg:col-span-5 p-4 text-[#555D68]'
                 >
                     {/* Same content as before */}
@@ -97,20 +97,24 @@ export default function SendMoneyInstantly() {
 
                     <p className='text-[.7rem] py-3'>Delivery Time: By 54 seconds from now*</p>
 
-                    <div className='px-6 flex justify-between text-[.7rem] mt-2'>
-                        <motion.button
-                            whileHover={{ scale: 1.05 }}
-                            className='px-6 py-2 border border-1 text-[var(--primary-color)] border-[var(--primary-color)] rounded-md hover:bg-gray-200 transition duration-200'
-                        >
-                            Compare Price
-                        </motion.button>
+                    <div className='flex justify-between text-[.7rem] mt-2'>
+                        <div>
+                            <motion.button
+                                whileHover={{ scale: 1.05 }}
+                                className='w-full px-6 py-2 border border-1 text-[var(--primary-color)] border-[var(--primary-color)] rounded-md hover:bg-gray-200 transition duration-200'
+                            >
+                                Compare Price
+                            </motion.button>
+                        </div>
 
-                        <motion.button
-                            whileHover={{ scale: 1.05 }}
-                            className='px-6 py-2 bg-[var(--primary-color)] text-[#2AD5FF] rounded-md hover:bg-blue-900 transition duration-200'
-                        >
-                            Get Started
-                        </motion.button>
+                        <div>
+                            <motion.button
+                                whileHover={{ scale: 1.05 }}
+                                className='px-6 w-full py-3 bg-[var(--primary-color)] text-[#2AD5FF] rounded-md hover:bg-blue-900 transition duration-200'
+                            >
+                                Get Started
+                            </motion.button>
+                        </div>
                     </div>
                 </motion.div>
 
