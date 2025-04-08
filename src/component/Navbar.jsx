@@ -33,7 +33,7 @@ const Navbar = () => {
                         <ul className="flex md:flex-row flex-col md:pr-16 md:items-center md:gap-[4vw] gap-4">
                             <li>
                                 <NavLink
-                                    to="/home"
+                                    to="/"
                                     className="group relative inline-block py-2 px-5 focus:text-[#0d438d]"
                                     onClick={handleLinkClick}
                                 >
