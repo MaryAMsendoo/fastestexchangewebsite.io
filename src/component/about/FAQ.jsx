@@ -27,18 +27,6 @@ export default function FAQ() {
 
       {/* about us */}
       <div className='text-[#000000] font-[500] text-[.8rem]'>
-        <div className='m-[auto] my-4 pb-2'>
-          <h4 className='pl-2 text-[#002455] text-[.9rem]'>About Us</h4>
-          <p className='flex justify-between gap-4 leading-[2] pl-2 text-[#555D68] text-[.7rem] py-4'>
-            <span className=''>
-              Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.
-              Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
-            </span>
-            <i>
-              <img src={arrowup} alt="indicator" className='md:w-[18px] w-[22px] pt-2' />
-            </i>
-          </p>
-        </div>
 
         {/* FAQ */}
         <div>
