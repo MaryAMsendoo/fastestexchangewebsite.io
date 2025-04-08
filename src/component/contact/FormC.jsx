@@ -102,6 +102,7 @@ export default function FormC() {
                 viewport={{ once: false }}
             >
                 <iframe
+                    title="Gandaria Ventures Limited Location Map"
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3953.8626167790962!2d8.554243573598072!3d7.697889208406049!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x105a7f000d4abefd%3A0xcd8810f3776dfe6b!2sGandaria%20Ventures%20Limited!5e0!3m2!1sen!2sng!4v1743756794045!5m2!1sen!2sng"
                     style={{ border: 0 }}
                     loading="lazy"

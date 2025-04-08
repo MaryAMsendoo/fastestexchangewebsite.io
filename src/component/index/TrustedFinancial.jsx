@@ -76,7 +76,7 @@ export default function TrustedFinancial() {
                         whileInView={{ opacity: 1, scale: 1 }}
                         transition={{ duration: 0.8 }}
                     >
-                        <img src={people} alt="picture of people" className='w-[350px]' />
+                        <img src={people} alt="people" className='w-[350px]' />
                     </motion.div>
                 </motion.div>
             </section>
