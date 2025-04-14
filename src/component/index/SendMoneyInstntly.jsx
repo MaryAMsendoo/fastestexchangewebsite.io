@@ -19,7 +19,7 @@ export default function SendMoneyInstntly() {
                         className='lg:col-span-6 p-6'
                     >
                         <div className='pt-10 px-6'>
-                            <img src={indexImg} alt="image of a man" className='w-[100%] pt-8' />
+                            <img src={indexImg} alt="a man" className='w-[100%] pt-8' />
                         </div>
                     </motion.div>
 
