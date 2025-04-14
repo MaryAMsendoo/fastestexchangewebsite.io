@@ -1,7 +1,6 @@
 import React from 'react';
 import { motion } from "framer-motion";
 import arrow from "../assets/images/arrowupdown.png";
-import arrowup from "../assets/images/p_arrow-rt.png";
 import indexImg from "../assets/images/Frame 2.png";
 
 export default function SendMoneyInstntly() {
