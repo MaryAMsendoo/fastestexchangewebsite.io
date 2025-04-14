@@ -28,11 +28,10 @@ export default function WhyFastest() {
               src={coins}
               alt="coins"
               className='w-[250px] pt-4'
-              animate={{
-                rotate: [0, -5, 5, -5, 5, 0],
-              }}
+              whileInView={{rotate: [0, -5, 5, -5, 5, 0],}}
+              viewport={{once: false,}}
               transition={{
-                repeat: Infinity,
+                repeat: 0.05,
                 duration: 2,
                 ease: "easeInOut",
               }}

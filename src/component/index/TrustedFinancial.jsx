@@ -14,7 +14,7 @@ export default function TrustedFinancial() {
                 <motion.div
                     className='max-w-90vw h-fit px-[4%] grid lg:grid-cols-2 sm:grid-cols-1 gap-8 rounded-lg p-8 bg-gradient-to-r from-black to-[#06069a] opacity-70'
                     initial={{ opacity: 0 }}
-                    whileInView={{ opacity: 1 }}
+                    whileInView={{ opacity: 0.8 }}
                     transition={{ duration: 1.2, ease: 'easeOut' }}
                 >
                     {/* Left Section with Animations */}

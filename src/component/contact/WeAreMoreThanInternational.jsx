@@ -29,9 +29,10 @@ export default function WeAreMoreThanInternational() {
 
                         <motion.div
                             className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center"
-                            animate={{ x: 0 }}
+                            whileInView={{ x: 0 }}
                             initial={{ x: -10 }}
-                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: Infinity, repeatType: "reverse" }}
+                            viewport={{once: false}}
+                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: 0.5, repeatType: "reverse" }}
                         >
                             <div className='flex px-2 gap-4'>
                                 <img className='w-[20px] h-[20px]' src={mapIcon} alt="location" />
@@ -41,9 +42,10 @@ export default function WeAreMoreThanInternational() {
 
                         <motion.div
                             className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center"
-                            animate={{ x: 0 }}
+                            whileInView={{ x: 0 }}
                             initial={{ x: 10 }}
-                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: Infinity, repeatType: "reverse" }}
+                            viewport={{once: false}}
+                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: 0.5, repeatType: "reverse" }}
                         >
                             <div className='flex px-2 gap-4'>
                                 <img className='w-[20px] h-[20px]' src={mailIcon} alt="email" />
@@ -53,9 +55,10 @@ export default function WeAreMoreThanInternational() {
 
                         <motion.div
                             className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center"
-                            animate={{ x: 0 }}
+                            whileInView={{ x: 0 }}
+                            viewport={{once: false}}
                             initial={{ x: -10 }}
-                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: Infinity, repeatType: "reverse" }}
+                            transition={{ type: "spring", stiffness: 100, damping: 10, repeat: 0.5, repeatType: "reverse" }}
                         >
                             <div className='flex px-2 gap-4'>
                                 <img className='w-[20px] h-[20px]' src={callIcon} alt="call" />
