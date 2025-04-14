@@ -60,13 +60,17 @@ export default function FastestExchange() {
                     viewport={{ once: false }}
                     transition={{ duration: 1, ease: "easeOut" }}
                 >
-                    <h1 className="px-6 pt-6 text-[2.5rem] md:text-[3.5rem] font-extrabold leading-none text-[var(--primary-color)]">
+                   <div>
+                   <h1 className="px-6 pt-6 text-[2.5rem] md:text-[3.5rem] font-extrabold leading-none text-[var(--primary-color)]">
                         Fastest <br /> Exchange <br />
                         for <span className="relative text-[var(--second-primary-color)]">You.</span>
                     </h1>
-                    <p className="pt-8 px-6 text-[#93969d] font-[400] text-[.8rem] md:text-[.9rem]">
+                   </div>
+                   <div>
+                   <p className="pt-8 px-6 text-[#93969d] font-[400] text-[.8rem] md:text-[.9rem]">
                         Send Money Instantly, Buy and Sell USDT <br />& Bitcoin with Fastest
                     </p>
+                   </div>
 
                     {/* Countries List */}
                     <motion.div
@@ -154,10 +158,10 @@ export default function FastestExchange() {
                                 />
                             </div>
 
-                            {/* Exchange Arrow */}
+                             {/* Exchange symbol  */}
                             <div className="flex justify-center my-">
                                 <img src={exchangesign} alt="exchange" className="w-7" />
-                            </div>
+                            </div> 
 
                             {/* To Currency */}
                             <div className="w-full max-w-md mx-auto relative -top-5">
@@ -173,9 +177,11 @@ export default function FastestExchange() {
                                 />
                             </div>
 
+                            <div>
                             <button className="text-[.8rem] font-bold py-[9px] px-6 w-full mb-4 bg-[var(--primary-color)] text-[#2AD5FF] rounded-md hover:bg-blue-900 transition duration-200">
                                 Get Started
                             </button>
+                            </div>
 
                             <div className="flex items-start text-[#555D68] text-[.6rem] gap-2">
                                 <img className="w-4 h-4 mt-2" src={infoIcon} alt="info" />

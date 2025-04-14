@@ -57,29 +57,7 @@ export default function SendMoneyInstntly() {
                 </div>
             </section>
 
-            {/* Bottom Section */}
-            <motion.section
-                initial={{ opacity: 0, scale: 0.9 }}
-                whileInView={{ opacity: 1, scale: 1 }}
-                transition={{ duration: 0.7, ease: "easeOut" }}
-                viewport={{ once: false }}
-                className='mb-[6%]'
-            >
-                <div className='py-16'>
-                    <h3 className='w-full text-[#002455] text-center text-[1.2rem] font-[700] leading-[1]'>
-                        Get rates delivered to you in your <span className='relative text-[var(--second-primary-color)] box'>inbox</span>
-                    </h3>
-                </div>
-
-                <div className='md:w-[20%] w-[50%] m-[auto] mb-4 border-b-[1px] border-[var(--primary-color)]'>
-                    <p className='flex justify-between text-[#70798D] text-center text-[.7rem] leading-[2] pl-4'>
-                        <span>Email</span>
-                        <i className="flex justify-center items-center ml-6 h-[20px] w-[20px] rounded-full bg-[var(--primary-color)]">
-                            <img src={arrowup} alt="arrow" />
-                        </i>
-                    </p>
-                </div>
-            </motion.section>
+            
         </>
     );
 }
