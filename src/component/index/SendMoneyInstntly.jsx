@@ -34,7 +34,7 @@ export default function SendMoneyInstntly() {
                             Send Money Instantly, <br /> Securely and Hassle-Free <br /> with
                             <span className='relative text-[var(--second-primary-color)] send_money'> Fastest</span>
                         </h1>
-                        <div className='text-[#555D68] text-[.7rem] leading-[2]'>
+                        <div className='text-[#555D68] text-[.9rem] leading-[2]'>
                             <p className='px-4 py-2'>
                                 Transferring money abroad does not have to be slow, risky or complicated. At Fastest,
                                 we utilize cutting-edge technology to offer instant, secure and hassle-free global money transfers.

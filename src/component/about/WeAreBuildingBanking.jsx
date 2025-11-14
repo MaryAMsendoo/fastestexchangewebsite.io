@@ -23,7 +23,7 @@ export default function WeAreBuildingBanking() {
                     whileInView={{ opacity: 1, y: 0 }}
                     transition={{ delay: 0.3, duration: 0.8 }}
                 >
-                    <h2 className='px-4 text-[1.1rem] md:text-[1.3rem] leading-[1.1] font-[800] bg-gradient-to-r from-[#2AD5FF] to-[#D71E7E] bg-clip-text text-transparent'>
+                    <h2 className='px-4 text-[1.1rem] md:text-[2rem] leading-[1.1] font-[800] bg-gradient-to-r from-[#2AD5FF] to-[#D71E7E] bg-clip-text text-transparent'>
                         We're Building Banking for <br /> the Internet Economy
                     </h2>
                 </motion.div>

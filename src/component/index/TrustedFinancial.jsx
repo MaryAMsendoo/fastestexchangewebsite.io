@@ -21,7 +21,7 @@ export default function TrustedFinancial() {
                     <div className="px-14">
                         {/* Big text slide-in */}
                         <motion.h1
-                            className='text-white text-[2rem] font-[800] leading-[1.3] py-6'
+                            className='text-white text-[2rem] font-[800] leading-[1.4] py-6'
                             initial={{ x: -100, opacity: 0 }}
                             whileInView={{ x: 0, opacity: 1 }}
                             transition={{ type: 'spring', stiffness: 100, damping: 25 }}
@@ -31,7 +31,7 @@ export default function TrustedFinancial() {
 
                         {/* Small text - animate by words */}
                         <motion.p
-                            className='text-[.8rem] text-[white] pt-4'
+                            className='text-[1rem] text-[white] pt-4'
                             initial={{ opacity: 0 }}
                             animate={{ opacity: 1 }}
                             whileInView={{ opacity: 1 }}
@@ -59,7 +59,7 @@ export default function TrustedFinancial() {
 
                         {/* Button Fade-in with Hover effect */}
                         <motion.button
-                            className='my-10 px-8 py-[8px] bg-gradient-to-r from-black to-[#06069a] opacity-70 text-[.6rem] text-[#2AD5FF] border border-1 border-[var(--primary-color)] rounded-md hover:bg-[#05295c] transition duration-200'
+                            className='my-10 px-8 py-[8px] bg-gradient-to-r from-black to-[#06069a] opacity-70 text-[.9rem] text-[#2AD5FF] border border-1 border-[var(--primary-color)] rounded-md hover:bg-[#05295c] transition duration-200'
                             initial={{ opacity: 0 }}
                             whileInView={{ opacity: 1 }}
                             transition={{ duration: 1, delay: 1 }}

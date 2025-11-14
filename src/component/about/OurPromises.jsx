@@ -14,12 +14,12 @@ export default function OurPromises() {
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ duration: 0.8 }}
                     >
-                        About Us<span className='text-[var(--second-primary-color)] text-2xl leading-[.5] pl-3'>&#8594;</span>
+                        About Us<span className='text-[var(--second-primary-color)] text-3xl leading-[.5] pl-3'>&#8594;</span>
                     </motion.p>
 
                     {/* Our Promise Title Animation */}
                     <motion.h3
-                        className='md:pt-20 pt-10 text-[1.5rem] text-[#002455] font-[800] leading-[1.3]'
+                        className='md:pt-20 pt-10 text-[1.8rem] text-[#002455] font-[800] leading-[1.3]'
                         initial={{ opacity: 0, y: 30 }}
                         animate={{ opacity: 1, y: 0 }}
                         viewport={{ once: false }}
@@ -30,7 +30,7 @@ export default function OurPromises() {
 
                     {/* Text Content Animation */}
                     <motion.div
-                        className='text-[.7rem] text-[#555D68] py-12 pr-8'
+                        className='text-[1rem] text-[#555D68] py-12 pr-8'
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         transition={{ delay: 0.6, duration: 0.8 }}
@@ -72,17 +72,17 @@ export default function OurPromises() {
                 <div className='lg:col-span-6 pt-4 '>
                     {/* About Us Text Animation */}
                     <motion.p
-                        className='flex color-[#002455] tracking-[0.3rem] uppercase text-[.6rem] md:text-[.7rem]'
+                        className='flex color-[#002455] tracking-[0.3rem] uppercase text-[.7rem] md:text-[.8rem]'
                         initial={{ opacity: 0, x: -100 }}
                         animate={{ opacity: 1, x: 0 }}
                         transition={{ delay: 0.6, duration: 0.8 }}
                     >
-                        About Us<span className='text-[var(--second-primary-color)] text-2xl leading-[.5] pl-3'>&#8594;</span>
+                        About Us<span className='text-[var(--second-primary-color)] text-3xl leading-[.5] pl-3'>&#8594;</span>
                     </motion.p>
 
                     {/* Promise Details Animation */}
                     <motion.div
-                        className='flex gap-6 text-[.8rem] text-[#555D68] py-12 '
+                        className='flex gap-6 text-[1rem] text-[#555D68] py-12 '
                         initial={{ opacity: 0 }}
                         animate={{ opacity: 1 }}
                         viewport={{ once: false }}

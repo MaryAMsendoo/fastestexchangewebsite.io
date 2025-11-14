@@ -16,14 +16,14 @@ export default function WhatOurClientSay() {
                     viewport={{ once: false}}
                     transition={{ type: "spring", stiffness: 100, damping: 25 }}
                 >
-                    <p className='flex color-[#002455] tracking-[0.3rem] uppercase text-[.7rem]'>
+                    <p className='flex color-[#002455] tracking-[0.3rem] uppercase text-[1rem]'>
                         Testimonials
                         <span className='text-[var(--second-primary-color)] text-2xl leading-[.5] pl-3'>&#8594;</span>
                     </p>
                     <h3 className='pt-6 text-[1.5rem] font-[800] leading-[1.3]'>
                         What our <br /><span className='relative text-[var(--second-primary-color)] client'>Clients</span> say
                     </h3>
-                    <p className='text-[.7rem] text-[#555D68] py-12'>
+                    <p className='text-[.9rem] text-[#555D68] py-12'>
                         Here's what some of our clients have to say about their experience using Fastest
                     </p>
                 </motion.div>
@@ -65,7 +65,7 @@ export default function WhatOurClientSay() {
                                         animate={{ opacity: 1, x: 0 }}
                                         transition={{ duration: 0.9 }}
                                     />
-                                    <p className='text-[.7rem] text-[#555D68] py-10'>
+                                    <p className='text-[.9rem] text-[#555D68] py-10'>
                                         {item.text}
                                     </p>
                                 </div>
@@ -79,7 +79,7 @@ export default function WhatOurClientSay() {
                                             transition={{ type: 'spring', stiffness: 200 }}
                                         />
                                     </span>
-                                    <span className='leading-[1.7]'>{item.name}</span>
+                                    <span className='leading-[1.7] text-[.8rem]'>{item.name}</span>
                                 </p>
                             </motion.div>
                         ))}

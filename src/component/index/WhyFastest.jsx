@@ -18,7 +18,7 @@ export default function WhyFastest() {
           whileInView={{ opacity: 1, x: 0 }}
           transition={{ type: "spring", stiffness: 100, damping: 15 }}
         >
-          <p className='flex color-[#002455] tracking-[0.3rem] uppercase text-[.7rem]'>
+          <p className='flex color-[#002455] tracking-[0.3rem] uppercase text-[1rem]'>
             WHY FASTEST?
             <span className='text-[var(--second-primary-color)] text-2xl leading-[.5] pl-3'>&#8594;</span>
           </p>
@@ -36,10 +36,10 @@ export default function WhyFastest() {
                 ease: "easeInOut",
               }}
             />
-            <h3 className='pt-6 text-[1.3rem] font-[800] leading-[1.3]'>
+            <h3 className='pt-6 text-[1.4rem] font-[800] leading-[1.3]'>
               Sending International Business Payments or <span className='text-[var(--second-primary-color)]'>Sending Money</span> to <span className='text-[#2E42A5]'>Family Overseas?</span>
             </h3>
-            <p className='text-[.7rem] pt-8'>Fastest is your Fast and Reliable Solution</p>
+            <p className='text-[.9rem] pt-8'>Fastest is your Fast and Reliable Solution</p>
           </div>
         </motion.div>
 
@@ -76,8 +76,8 @@ export default function WhyFastest() {
               transition={{ delay: i * 0.2, duration: 0.5, type: "tween" }}
             >
               <img src={item.img} alt="" className='w-[44px]' />
-              <h4 className='font-[800] text-[.7rem] py-4'>{item.title}</h4>
-              <p className='text-[.6rem]'>{item.desc}</p>
+              <h4 className='font-[800] text-[1rem] py-4'>{item.title}</h4>
+              <p className='text-[.9rem]'>{item.desc}</p>
             </motion.div>
           ))}
         </div>

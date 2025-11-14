@@ -18,14 +18,14 @@ export default function WeAreMoreThanInternational() {
                         viewport={{ once: false }}
                         transition={{ duration: 1, ease: "easeOut" }}
                     >
-                        <h2 className='px-6 text-[1rem] text-center font-extrabold leading-none text-[var(--primary-color)]'>
+                        <h2 className='px-6 text-[1.5rem] text-center font-extrabold leading-none text-[var(--primary-color)]'>
                             We're more than an International <br />
                             <span className='relative text-[var(--second-primary-color)]'>Exchange Platform</span>
                         </h2>
                     </motion.div>
 
                     {/* Contact info with Shake Animation */}
-                    <div className="grid md:grid-cols-3 gap-10 pt-[10%] text-[#555D68] text-[.5rem] items-center">
+                    <div className="grid md:grid-cols-3 gap-10 pt-[10%] text-[#555D68] text-[.8rem] items-center">
 
                         <motion.div
                             className="flex bg-white gap-4 px-4 py-3 shadow-lg rounded-full w-full sm:w-auto items-center"
@@ -35,7 +35,7 @@ export default function WeAreMoreThanInternational() {
                             transition={{ type: "spring", stiffness: 100, damping: 10, repeat: 0.5, repeatType: "reverse" }}
                         >
                             <div className='flex px-2 gap-4'>
-                                <img className='w-[20px] h-[20px]' src={mapIcon} alt="location" />
+                                <img className='w-[30px] h-[30px]' src={mapIcon} alt="location" />
                                 <p>No. 90 George Akume Way <br />Makurdi, Benue, Nigeria</p>
                             </div>
                         </motion.div>
@@ -48,7 +48,7 @@ export default function WeAreMoreThanInternational() {
                             transition={{ type: "spring", stiffness: 100, damping: 10, repeat: 0.5, repeatType: "reverse" }}
                         >
                             <div className='flex px-2 gap-4'>
-                                <img className='w-[20px] h-[20px]' src={mailIcon} alt="email" />
+                                <img className='w-[30px] h-[30px]' src={mailIcon} alt="email" />
                                 <p>hello@fastest.exchange <br />info@fastest.exchange</p>
                             </div>
                         </motion.div>
@@ -61,7 +61,7 @@ export default function WeAreMoreThanInternational() {
                             transition={{ type: "spring", stiffness: 100, damping: 10, repeat: 0.5, repeatType: "reverse" }}
                         >
                             <div className='flex px-2 gap-4'>
-                                <img className='w-[20px] h-[20px]' src={callIcon} alt="call" />
+                                <img className='w-[30px] h-[30px]' src={callIcon} alt="call" />
                                 <div>
                                     <p>+256 780 433 930</p>
                                     <p>+234 708 849 4910</p>

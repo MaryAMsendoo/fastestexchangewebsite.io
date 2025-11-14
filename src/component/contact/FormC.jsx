@@ -42,17 +42,17 @@ export default function FormC() {
                         transition={{ duration: 0.6 }}
                         viewport={{ once: false }}
                     >
-                        <h3 className='text-[1.3rem] font-extrabold leading-none text-[var(--primary-color)]'>
+                        <h3 className='text-[1.7rem] font-extrabold leading-none text-[var(--primary-color)]'>
                             Fill In your <br />
                             <span className='text-[var(--second-primary-color)]'>Information</span>
                         </h3>
-                        <p className='text-[.6rem] text-[#002455] pt-2'>
+                        <p className='text-[.9rem] text-[#002455] pt-2'>
                             and we'll be in touch as soon as we can!
                         </p>
                     </motion.header>
 
                     {/* Input Fields with stagger effect */}
-                    <div className="flex flex-col text-[#555D68] pt-6 text-[.6rem] space-y-2">
+                    <div className="flex flex-col text-[#555D68] pt-6 text-[.9rem] space-y-2">
                         {["name", "email", "phone", "message"].map((field, index) => (
                             <motion.input
                                 key={field}
@@ -83,8 +83,8 @@ export default function FormC() {
                             viewport={{ once: false }}
                             type="submit"
                         >
-                            <p className='flex text-[#555D68] text-[.7rem] font-bold leading-[2] px-4 py-6'>
-                                <i className="flex justify-center items-center mr-6 h-[18px] w-[18px] rounded-full bg-[var(--primary-color)]">
+                            <p className='flex text-[#555D68] text-[.9rem] font-bold leading-[2] px-4 py-6'>
+                                <i className="flex justify-center items-center mr-6 h-[25px] mt-1 w-[25px] rounded-full bg-[var(--primary-color)]">
                                     <img src={arrowup} alt="arrow" />
                                 </i>
                                 <span className='text-[#002455]'>Submit</span>

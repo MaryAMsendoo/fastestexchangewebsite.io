@@ -17,14 +17,14 @@ export default function PopularCountry() {
                     whileInView={{ x: 0, opacity: 1 }}
                     transition={{ type: 'spring', stiffness: 100, damping: 25 }}
                 >
-                    <h3 className='pt-6 text-[1.5rem] font-[800] leading-[1.3]'>
+                    <h3 className='pt-6 text-[1.6rem] font-[800] leading-[1.3]'>
                         Popular Countries <br />We <span className='relative text-[var(--second-primary-color)] popular_countries'>Send Money</span>
                     </h3>
                 </motion.div>
 
                 {/* Country Logos with Staggered Animation */}
                 <motion.div
-                    className='grid grid-cols-3 gap-4 uppercase text-[.6rem] font-[600] text-[#555D68]'
+                    className='grid grid-cols-3 gap-4 uppercase text-[.8rem] font-[600] text-[#555D68]'
                     initial={{ opacity: 0 }}
                     whileInView={{ opacity: 1 }}
                     transition={{ duration: 1, staggerChildren: 0.3 }} // Stagger animation for each child

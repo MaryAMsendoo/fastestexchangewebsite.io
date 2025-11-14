@@ -16,7 +16,7 @@ export default function HowItWorks() {
 
                 {/* Word-by-word animation */}
                 <motion.h2
-                    className="uppercase text-[.7rem] font-normal text-[#7B8695] text-center flex flex-wrap"
+                    className="uppercase text-[.9rem] font-normal text-[#7B8695] text-center flex flex-wrap"
                 >
                     {words.map((word, index) => (
                         <motion.span
@@ -33,7 +33,7 @@ export default function HowItWorks() {
                 </motion.h2>
             </header>
 
-            <h3 className='text-center text-[1.3rem] font-bold text-[var(--primary-color)] leading-[6]'>How it works</h3>
+            <h3 className='text-center text-[1.6rem] font-bold text-[var(--primary-color)] leading-[6]'>How it works</h3>
 
             <div className='grid lg:grid-cols-5 md:grid-cols-1 sm:grid-cols-1 justify-center gap-3'>
 
@@ -45,9 +45,9 @@ export default function HowItWorks() {
                     transition={{ type: "spring", delay: 0.2 }}
                     viewport={{ once: false }}
                 >
-                    <div className='point w-[25px] h-[25px] text-sm rounded-full bg-[var(--primary-color)] leading-[1.68] text-[var(--second-primary-color)]'>1</div>
-                    <h4 className='text-[0.9375rem3] text-[var(--primary-color)] font-[800]'>Register</h4>
-                    <p className='text-[#555D68] text-[0.9rem] leading-[1.4] w-[400] p-2'>Register yourself as a Fastest user</p>
+                    <div className='point w-[30px] h-[30px] text-lg rounded-full bg-[var(--primary-color)] leading-[1.68] text-[var(--second-primary-color)]'>1</div>
+                    <h4 className='text-[1.4rem] text-[var(--primary-color)] font-[800]'>Register</h4>
+                    <p className='text-[#555D68] text-[1rem] leading-[1.4] w-[400] p-2'>Register yourself as a Fastest user</p>
                 </motion.div>
 
                 <div className='flex flex-col items-center pt-10 pb-10'>
@@ -62,9 +62,9 @@ export default function HowItWorks() {
                     transition={{ type: "spring", delay: 0.4 }}
                     viewport={{ once: false }}
                 >
-                    <div className='w-[25px] h-[25px] text-sm rounded-full bg-[var(--primary-color)] leading-[1.68] text-[var(--second-primary-color)]'>2</div>
-                    <h4 className='text-[0.8rem3] text-[var(--primary-color)] font-[800]'>Verify your Identity</h4>
-                    <p className='text-[#555D68] text-[0.9rem] leading-[1.4] w-[400] p-2'>Our process is simple and easy</p>
+                    <div className='w-[30px] h-[30px] text-lg rounded-full bg-[var(--primary-color)] leading-[1.68] text-[var(--second-primary-color)]'>2</div>
+                    <h4 className='text-[1.4rem] text-[var(--primary-color)] font-[800]'>Verify your Identity</h4>
+                    <p className='text-[#555D68] text-[1rem] leading-[1.4] w-[400] p-2'>Our process is simple and easy</p>
                 </motion.div>
 
                 <div className='flex flex-col items-center pt-10 pb-10'>
@@ -79,9 +79,9 @@ export default function HowItWorks() {
                     transition={{ type: "spring", delay: 0.6 }}
                     viewport={{ once: false }}
                 >
-                    <div className='w-[25px] h-[25px] text-sm rounded-full bg-[var(--primary-color)] leading-[1.68] text-[var(--second-primary-color)]'>3</div>
-                    <h4 className='text-[0.9375rem3] text-[var(--primary-color)] font-[800]'>Success</h4>
-                    <p className='text-[#555D68] text-[0.9rem] leading-[1.4] w-[400] p-2'>You can use Fastest and all its facilities</p>
+                    <div className='w-[30px] h-[30px] text-lg rounded-full bg-[var(--primary-color)] leading-[1.68] text-[var(--second-primary-color)]'>3</div>
+                    <h4 className='text-[1.4rem] text-[var(--primary-color)] font-[800]'>Success</h4>
+                    <p className='text-[#555D68] text-[1rem] leading-[1.4] w-[400] p-2'>You can use Fastest and all its facilities</p>
                 </motion.div>
 
             </div>

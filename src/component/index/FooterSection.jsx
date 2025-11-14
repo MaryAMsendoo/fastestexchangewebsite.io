@@ -14,11 +14,11 @@ export default function FooterSection() {
                 viewport={{ once: false }}
                 transition={{ duration: 1.5, ease: "easeInOut" }}
             >
-                <div className='grid md:grid-cols-3 gap-4 text-[#70798D] text-[.7rem]'>
+                <div className='grid md:grid-cols-3 gap-4 text-[#70798D] text-[.8rem]'>
 
                     <div className="md:text-left text-center">
                         <div>
-                            <img src={fastestlogo} alt="fasteslogo" className='w-[80px] pb-2' />
+                            <img src={fastestlogo} alt="fasteslogo" className='w-[120px] pb-2' />
                         </div>
                         <div>
                             <ul>
@@ -32,19 +32,19 @@ export default function FooterSection() {
                     </div>
 
                     <div className="md:text-left text-center">
-                        <ul className="flex md:flex-row flex-col md:pr-10 md:items-center md:gap-[2vw] gap-4">
+                        <ul className="flex md:flex-row flex-col md:pr-10 md:items-center md:gap-[1vw] gap-4">
                             <li>
                                 <NavLink to="/" className="hover:text-[var(--primary-color)]">
                                     Home
                                 </NavLink>
                             </li>
                             <li>
-                                <NavLink to="" className="hover:text-[var(--primary-color)]">
+                                <NavLink to="/about" className="hover:text-[var(--primary-color)]">
                                     About Us
                                 </NavLink>
                             </li>
                             <li>
-                                <NavLink to="" className="hover:text-[var(--primary-color)]">
+                                <NavLink to="/about" className="hover:text-[var(--primary-color)]">
                                     FAQ
                                 </NavLink>
                             </li>
@@ -75,7 +75,7 @@ export default function FooterSection() {
                                 </NavLink>
                             </li>
                             <li>
-                                <NavLink to="" className="hover:text-[var(--primary-color)]">
+                                <NavLink to="/" className="hover:text-[var(--primary-color)]">
                                     Terms of Use
                                 </NavLink>
                             </li>

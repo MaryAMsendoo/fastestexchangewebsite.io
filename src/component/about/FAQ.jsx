@@ -9,24 +9,24 @@ export default function FAQ() {
   const handleSelection = (currentId) => {
     setSelection((prevSelection) =>
       prevSelection.includes(currentId)
-        ? prevSelection.filter((id) => id !== currentId) // Remove if already opened
-        : [...prevSelection, currentId] // Add if not selected
+        ? prevSelection.filter((id) => id !== currentId) 
+        : [...prevSelection, currentId] 
     );
   };
 
   return (
     <div className='md:px-[20%] px-[10%] pb-[6%]'>
       <div className='text-center border-b-[1px] pb-10 border-[#E4E4E4]'>
-        <h3 className='md:pt-10 pt-5 text-[1rem] md:text-[1.6rem] text-[#002455] font-[800] leading-[1.3]'>
+        <h3 className='md:pt-10 pt-5 text-[1.2rem] md:text-[1.7rem] text-[#002455] font-[800] leading-[1.3]'>
           FA<span className='text-[var(--second-primary-color)]'>Q</span>
         </h3>
-        <p className='text-[.8rem] font-[400] text-[#000000] leading-[2]'>
+        <p className='text-[1rem] font-[400] text-[#000000] leading-[2]'>
           Frequently asked questions
         </p>
       </div>
 
       {/* about us */}
-      <div className='text-[#000000] font-[500] text-[.8rem]'>
+      <div className='text-[#000000] font-[500] text-[1rem]'>
 
         {/* FAQ */}
         <div>
@@ -55,7 +55,7 @@ export default function FAQ() {
                 {/* Show the answer only if the item is in the selection array */}
                 {selection.includes(dataItem.id) && (
                   <div
-                    className="faq-answer text-[.8rem] text-[#000000] font-[200] py-2 
+                    className="faq-answer text-[.9rem] text-[#000000] font-[200] py-2 
                     transition-all duration-500 ease-in-out max-h-[500px] overflow-hidden transform opacity-100"
                   >
                     {dataItem.message}

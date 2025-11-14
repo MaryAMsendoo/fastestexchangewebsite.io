@@ -3,6 +3,7 @@ import { motion } from 'framer-motion';
 import bglogo from "../assets/images/fastest-logo.png";
 import laptop from "../assets/images/businessman-working-laptop 1.png";
 import arrowup from "../assets/images/p_arrow-rt.png";
+import { NavLink } from 'react-router-dom';
 
 export default function LetsBegin() {
     return (
@@ -28,7 +29,7 @@ export default function LetsBegin() {
                             </motion.div>
 
                             <motion.h3
-                                className='px-8 py-12 text-white font-[800] leading-[1.3] text-[2rem]'
+                                className='px-8 py-12 text-white font-[800] leading-[1.5] text-[2rem]'
                                 initial={{ opacity: 0, y: -50 }}
                                 whileInView={{ opacity: 1, y: 0 }}
                                 transition={{ delay: 0.3, duration: 0.8 }}
@@ -37,7 +38,7 @@ export default function LetsBegin() {
                             </motion.h3>
 
                             <motion.div
-                                className='text-[.7rem] text-[#FFFFFF] px-8 py-8'
+                                className='text-[.9rem] text-[#FFFFFF] px-8 py-8'
                                 initial={{ opacity: 0 }}
                                 whileInView={{ opacity: 1 }}
                                 transition={{ delay: 0.4, duration: 1 }}
@@ -45,12 +46,14 @@ export default function LetsBegin() {
                                 <p className='pb-3'>Fastest aims to revolutionize the way we think about money transfers by making them instant, secure, and accessible to everyone, everywhere.</p>
                                 <p>With a strong focus on user experience and innovation, Fastest is poised to become a leader in the global money transfer industry.</p>
                                 <motion.button
-                                    className='mt-10 px-8 py-[9px] bg-gradient-to-r from-black to-[#06069a] opacity-70 text-[.6rem] text-[#2AD5FF] border border-1 border-[var(--primary-color)] rounded-md hover:bg-gray-100 transition duration-200'
+                                    className='mt-10 px-8 py-[9px] bg-gradient-to-r from-black to-[#06069a] opacity-70 text-[.9rem] text-[#2AD5FF] border border-1 border-[var(--primary-color)] rounded-md hover:bg-gray-100 transition duration-200'
                                     whileHover={{ scale: 1.05 }}
                                     whileTap={{ scale: 0.95 }}
                                     transition={{ duration: 0.3 }}
                                 >
+                                    <NavLink to="https://app.fastest.exchange/login">
                                     Get Started
+                                    </NavLink>
                                 </motion.button>
                             </motion.div>
                         </div>
@@ -71,7 +74,7 @@ export default function LetsBegin() {
             <section className='mb-[6%]'>
                 <div className='py-16'>
                     <motion.h3
-                        className='w-full text-[#002455] text-center text-[1.2rem] font-[700] leading-[1]'
+                        className='w-full text-[#002455] text-center text-[1.5rem] font-[700] leading-[1]'
                         initial={{ opacity: 0 }}
                         whileInView={{ opacity: 1 }}
                         transition={{ delay: 0.5, duration: 0.8 }}
@@ -82,7 +85,7 @@ export default function LetsBegin() {
 
                 <div className='md:w-[20%] w-[50%] m-[auto] mb-4 border-b-[1px] border-[var(--primary-color)]'>
                     <motion.p
-                        className='flex justify-between text-[#70798D] text-center text-[.7rem] leading-[2] pl-4'
+                        className='flex justify-between text-[#70798D] text-center text-[.9rem] leading-[2] pl-4'
                         initial={{ opacity: 0 }}
                         whileInView={{ opacity: 1 }}
                         transition={{ delay: 0.6, duration: 0.8 }}
